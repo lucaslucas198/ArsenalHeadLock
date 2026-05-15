@@ -7,7 +7,6 @@ local _q1=_0x1.LocalPlayer
 local _q2=loadstring(game:HttpGet(_s(104,116,116,112,115,58,47,47,115,105,114,105,117,115,46,109,101,110,117,47,114,97,121,102,105,101,108,100)))()
 local _q3=_q2:CreateWindow({Name=_s(83,99,114,105,112,116,105,110,103,72,117,98,32,124,32,72,101,97,100,76,111,99,107),LoadingTitle=_s(83,99,114,105,112,116,105,110,103,72,117,98,32,72,101,97,100,76,111,99,107),LoadingSubtitle=_s(65,114,115,101,110,97,108),ConfigurationSaving={Enabled=true,FolderName=_s(83,99,114,105,112,116,105,110,103,72,117,98),FileName=_s(72,101,97,100,76,111,99,107)},Discord={Enabled=true,Invite=_s(85,77,113,56,110,117,81,100,98,88),RememberJoins=true},KeySystem=false})
 local _q4=_q3:CreateTab(_s(72,101,97,100,76,111,99,107),4483362458)
-local _q5={_s(69,110,97,98,108,101,100)..""..""=false,[_s(72,111,108,100,82,77,66)]=false,[_s(84,101,97,109,67,104,101,99,107)]=true,[_s(87,97,108,108,67,104,101,99,107)]=true}
 local _q5={Enabled=false,HoldRMB=false,TeamCheck=true,WallCheck=true}
 local _q6=false
 _0x2.RenderStepped:Connect(function()
